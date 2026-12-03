@@ -1,0 +1,40 @@
+{
+  "author": {
+    "id": "au-mwz4y4jshbre",
+    "keyId": "68fdba8f057b",
+    "name": "AFFerry"
+  },
+  "category": "工具",
+  "changelog": "",
+  "conflicts": [],
+  "delisted": false,
+  "description": "自用修改工具，按表格改船体/装备属性（当前changes.txt已预写金鹏级、损伤控制等修改，运行bat后生效，不想要可自行删除），支持一键还原、路径自动检测，不保证一定有效，使用前请仔细阅读README.md",
+  "displayName": "MyModifier",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier/releases/download/v1.5.0/evejs-mymodifier-1.5.0.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261126.x"
+  ],
+  "featured": false,
+  "highlights": [],
+  "history": [],
+  "id": "evejs-mymodifier",
+  "publishedAt": "2026-12-03",
+  "readme": [
+    "> **一句话**：在 `changes.txt` 里写「改哪个东西、改哪个属性、改成多少」，\n> 双击一个 bat 就生效；不满意双击另一个 bat 就还原。\n>\n> 这是**工具模组** —— 装上它本身不会改任何游戏内容，只有你填了表格才会改。",
+    "---"
+  ],
+  "repo": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier",
+  "requiresRestart": true,
+  "sha256": "ae221be896e74749c7a775745a1873ce0845b6c03651e6323ceb46d600601f79",
+  "sizeBytes": 129268,
+  "tags": [
+    "修改器"
+  ],
+  "version": "1.5.0"
+}
