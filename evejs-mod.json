@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier/releases/download/v1.5.0/evejs-mymodifier-1.5.0.zip"
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier/releases/download/v1.6.1/evejs-mymodifier-1.6.1.zip"
     }
   ],
   "evejsVersions": [
@@ -24,17 +24,17 @@
   "highlights": [],
   "history": [],
   "id": "evejs-mymodifier",
-  "publishedAt": "2026-12-03",
+  "publishedAt": "2026-12-04",
   "readme": [
     "> **一句话**：在 `changes.txt` 里写「改哪个东西、改哪个属性、改成多少」，\n> 双击一个 bat 就生效；不满意双击另一个 bat 就还原。\n>\n> 这是**工具模组** —— 装上它本身不会改任何游戏内容，只有你填了表格才会改。",
     "---"
   ],
   "repo": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier",
   "requiresRestart": true,
-  "sha256": "ae221be896e74749c7a775745a1873ce0845b6c03651e6323ceb46d600601f79",
-  "sizeBytes": 129268,
+  "sha256": "5f2141b682c41c2ec083c6b0b805e6db1bc948933f381c61a15cbfc2ba54bcbe",
+  "sizeBytes": 143786,
   "tags": [
     "修改器"
   ],
-  "version": "1.5.0"
+  "version": "1.6.1"
 }
