@@ -5,7 +5,7 @@
     "name": "AFFerry"
   },
   "category": "工具",
-  "changelog": "",
+  "changelog": "去掉作者使用痕迹，清理成纯净版本，修复一些已知问题",
   "conflicts": [],
   "delisted": false,
   "description": "自用修改工具，按表格改船体/装备属性（当前changes.txt已预写金鹏级、损伤控制等修改，运行bat后生效，不想要可自行删除），支持一键还原、路径自动检测，不保证一定有效，使用前请仔细阅读README.md",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier/releases/download/v1.6.1/evejs-mymodifier-1.6.1.zip"
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier/releases/download/v1.6.4/evejs-mymodifier-1.6.4.zip"
     }
   ],
   "evejsVersions": [
@@ -31,10 +31,10 @@
   ],
   "repo": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier",
   "requiresRestart": true,
-  "sha256": "5f2141b682c41c2ec083c6b0b805e6db1bc948933f381c61a15cbfc2ba54bcbe",
-  "sizeBytes": 143786,
+  "sha256": "1669136c83c54a93e3051e67f3e8cabfccada328d242759e8023de7df9c2cc42",
+  "sizeBytes": 138277,
   "tags": [
     "修改器"
   ],
-  "version": "1.6.1"
+  "version": "1.6.4"
 }
